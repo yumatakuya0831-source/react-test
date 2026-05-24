@@ -1,10 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import Setting from '../src/setting/index.jsx'
+import Test from '../src/Test/index'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Setting />
+    <Test />
   </StrictMode>,
 )
