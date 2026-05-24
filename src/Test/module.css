@@ -1,0 +1,107 @@
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background: #eee;
+}
+
+i {
+    margin-right: 8px;
+    font-size: 20px;
+ 
+}
+
+.app {
+    width: 390px;
+    height: 844px;
+    background: rgb(255, 255, 255);
+    padding: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* ヘッダー */
+.header {
+    background: #1e3a8a;
+    color: white;
+    padding: 16px;
+    font-weight: bold;
+}
+
+/* ボタン */
+.button {
+    margin: 16px 0;
+    padding: 14px;
+    text-align: center;
+    border-radius: 20px;
+    color: white;
+}
+
+.blue {
+    background: #3b82f6;
+}
+
+.green {
+    background: #22c55e;
+    margin-top: 250px;/* 次への位置調整 */
+}
+
+.red {
+    background: #22c55e;
+    margin-top: auto;/* 練習試合、配車編集次への位置調整 */
+}
+
+/* カード */
+.card {
+    background: #94cdf6;
+    padding: 12px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+/* 縦横ボックス */
+.member-box {
+    padding: 20px;
+}
+
+/* 横並びボックス */
+.row {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+
+    margin-bottom: 40px;
+}
+/* 文字の大きさ */
+.item {
+    width: 40%;
+    font-size: 16px
+}
+.item {
+    background: #f3f4f6;
+
+    padding: 16px;
+
+    border-radius: 12px;
+}
+   
+.bar{
+  width: 300px;
+  height: 12px;
+  background: #e5e5e5;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill{
+  width: 70%;
+  height: 100%;
+  background: #32d74b;
+  border-radius: 999px;
+}
